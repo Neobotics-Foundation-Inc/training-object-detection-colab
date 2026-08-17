@@ -2,7 +2,7 @@
 
 A Colab notebook that trains a YOLO26n object detection model on your own labeled images and exports it for deployment on a laptop or an embedded device.
 
-Written for university courses. Bring your own dataset, or use one your instructor provides.
+Written for university courses
 
 [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/Neobotics-Foundation-Inc/training-object-detection-colab/blob/main/YOLO26n_Object_Detection_Training.ipynb)
 

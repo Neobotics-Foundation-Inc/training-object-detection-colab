@@ -1,0 +1,13 @@
+data.zip
+*.zip
+custom_data/
+data/
+runs/
+my_model/
+data.yaml
+*.pt
+*.engine
+*.onnx
+*.tflite
+.ipynb_checkpoints/
+__pycache__/

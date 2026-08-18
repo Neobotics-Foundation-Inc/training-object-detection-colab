@@ -72,3 +72,11 @@ Section 7 covers running the trained weights on a computer with the Ultralytics 
 ## Attribution
 
 Based on the Train and Deploy YOLO Models notebook by Evan Juras, [EJ Technology Consultants](https://ejtech.io), forked from [EdjeElectronics/Train-and-Deploy-YOLO-Models](https://github.com/EdjeElectronics/Train-and-Deploy-YOLO-Models). Training uses [Ultralytics](https://docs.ultralytics.com/).
+
+## License
+
+Licensed under the Apache License, Version 2.0. See [LICENSE](LICENSE) for the full terms and [NOTICE](NOTICE) for attribution.
+
+Copyright 2026 Neobotics Foundation Inc.
+
+The notebook is a modified version of one released under the same license by Evan Juras, EJ Technology Consultants. Modified files carry a note saying so, as the license requires.

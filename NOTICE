@@ -1,0 +1,11 @@
+Training Object Detection on Google Colab
+Copyright 2026 Neobotics Foundation Inc.
+
+This product includes software developed as part of the Train and Deploy
+YOLO Models project:
+
+    Copyright 2024-2026 Evan Juras, EJ Technology Consultants
+    https://github.com/EdjeElectronics/Train-and-Deploy-YOLO-Models
+
+That project is licensed under the Apache License, Version 2.0. The notebook
+in this repository is a modified version of its training notebook.
